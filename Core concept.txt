@@ -1,0 +1,66 @@
+
+⚙️ Reactivity system (ref / reactive) finish
+          Best Practices
+               ✅ Use ref() for primitive types
+               ✅ Use reactive() for complex state (objects)
+               ✅ Never mutate props directly
+               ✅ Don’t overuse refs — keep state minimal
+               ✅ Always return reactive state from setup()
+🧩 setup() and lifecycle hooks  : An organized mind that is easy to read.
+    1- works after mounted in dom
+    2- use in vue 3 for : 
+        - organized code 
+        - out of complexity of options api
+        - derived the logic to groups
+        - Reutilisabilty
+    3- the trio gold of setup 
+        1- props 
+        2- emit
+        3- context
+    4- Lifecycle Hooks : They are methods that serve different stages of the component's lifecycle.
+             1-  onMounted It is used directly after the component is installed on the page (DOM exists).
+                 ✔️ Use: 
+                       – Answers API 
+                       - Dealing with the DOM 
+                       – Use localStorage 
+                       – animations start js Copy code
+             2-  onBeforeMount : It is used before the DOM is rendered We rarely use it.
+             3-  onUpdated : It serves a whole state that changes and rendering returns again.
+             4-  onBeforeUpdate : before update the dom 
+                   ✔️ use : 
+                       - for tracking
+             5-   onUnmounted : When a component is removed (page closes, route changes…)
+                   ✔️ use : 
+                       – Clean timers
+                       – Clear event listeners
+                       – Disable fetches
+             6-  onBeforeUpdate : Before deleting it
+                       ✔️Use it sparingly.
+             7-  onRenderTracked
+             8-   onRenderTriggered 
+🧠 computed and watch
+   1 -  what is computed
+        -  A computed value is a calculated value that is output from a state. 
+           We don't change it; Vue calculates it automatically.
+        - ✔ is derived value from another value 
+             💭example : 
+                 - fullname ▶ first + last 
+                 - number of cart items ▶ from list of items
+             ❌ problem : most of people makes function in template to calculate a value 
+                           this is makes execution repeat avery time component is render
+             ✔️ Solution: computed Vue makes the value cached You only count it once its original value changes.
+   2 -  what is watch : 
+        - watch is a monitor (listener) that monitors a change in a certain value, and when it changes → it executes code.
+        - ✔ watch = change monitor
+            💭example : 
+                - Monitoring user input
+                - Sending an API request when a value changes
+                - Saving data in localStorage when the state changes
+             ❌ problem : You need to perform a process where the value changes
+             ✔️ Solution:
+📦 Components and props
+🪄 Event emitting (parent–child communication)
+🔄 Router
+🏦 State management (Pinia)
+🧰 Composables (logic reuse)
+🚀 Project structure + best practices

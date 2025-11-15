@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Composition API avec CDN</title>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+    <title>Document</title>
+  </head>
+  <body>
+    <!-- Reactivity system (ref / reactive) -->
+    <div id="reactiveApp">
+      <input v-model="name" type="text" placeholder="enter your name" />
+      <input v-model="obj.firstName" type="text" placeholder="enter your first" />
+      <br />
+      <input v-model="obj.lastName" type="text" placeholder="enter your last" />
+      <br />
+      <button @click="obj.age++">inc Age</button>
+      <br />
+      <input v-model="newSkill" type="text" placeholder="add new skills" />
+      <br />
+
+      <button @click="handelNewSkill(newSkill)">add new skills</button>
+      <button @click="showSkills">show all skills</button>
+      <button @click="">show obj</button>
+      <div class="showData">
+        <p>name: {{name}}</p>
+        <p>first name: {{obj.firstName}}</p>
+        <p>last name : {{obj.lastName}}</p>
+        <p>age {{obj.age}}</p>
+      </div>
+    </div>
+    <div id="setupApp">
+      <h1>setup and hooks</h1>
+      <input v-model="name" type="text" />
+      <p>name : {{name}}</p>
+    </div>
+    <div id="computedWatchApp">
+      <p>number of items is : {{lengthItems}}</p>
+
+      <div>
+        <input v-model="user.firstName" type="text" placeholder="first" />
+        <input v-model="user.lastName" type="text" placeholder="last" />
+        <p>full name : {{fullName}}</p>
+        <p>email : {{user.email}}</p>
+        <input v-model="user.email" type="email" placeholder="email" />
+      </div>
+    </div>
+    <div id=""></div>
+    <div id=""></div>
+    <div id=""></div>
+    <div id=""></div>
+    <div id=""></div>
+    <script src="main.js"></script>
+  </body>
+</html>
